@@ -1,5 +1,7 @@
 # Hilbert-Metric Dynamics of PageRank and Noisy Cone Systems
 
+> **Archived.** Part of *Hilbert-metric dynamics on cones*: using the Hilbert projective metric and Birkhoff contraction to study iterations on positive cones (gradient flows, embeddings, and PageRank under noise). Related repositories: [nonlinear Perron–Frobenius](https://github.com/cis-aconiticacid/Embedding-and-Nonlinear-Perron-Frobenius) · [gradient flow](https://github.com/cis-aconiticacid/Hilbert_Metric_on_gradient_flow). Author: Xinyang Wen (文心扬), [cis-aconiticacid.github.io](https://cis-aconiticacid.github.io/).
+
 This repository hosts a small, self-contained toolkit for experimenting with PageRank dynamics inside the positive cone and inspecting their behavior under Hilbert's projective metric. The code is organized to support three core goals:
 
 1. Reproduce the classical Hilbert contraction of clean PageRank iterations.
